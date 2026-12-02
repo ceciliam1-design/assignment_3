@@ -1,25 +1,123 @@
-img {
-    max-width: 300px;      
-    height: auto;          
-    border-radius: 50%;    
-    border: 5px solid #3498db;
-    display: block;        
-    margin: 20px auto;     
 body {
-  font-family: 'Segoe UI', Arial, sans-serif;
-  line-height: 1.6;
-  background-color: #f4f1ec;
-  margin: 0;
-  padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f1ec;
+    color: #3e2f2f;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.5s, color 0.5s;
 }
 
 header {
-  position: sticky;
-  top: 0;
-  background-color: #3e2f2f;
-  color: white;
-  text-align: center;
-  padding: 15px 10px;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-  z-index: 1000;
+    position: sticky;
+    top: 0;
+    background-color: #3e2f2f;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
 }
+
+header h1 {
+    margin: 5px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d8bfa5;
+}
+
+.content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+img {
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    border: 5px solid #3498db;
+    display: block;
+    margin: 20px auto;
+}
+
+section h2 {
+    color: #3e2f2f;
+    font-size: 28px;
+}
+
+section p {
+    font-size: 17px;
+    padding: 0 15px;
+}
+
+button {
+    background-color: #3e2f2f;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: #6b5050;
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: #3e2f2f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+.low-exposure {
+    background-color: #292727;
+    color: #e8e0d5;
+}
+
+.low-exposure .content {
+    background-color: #403b38;
+}
+
+.low-exposure section h2 {
+    color: #e8e0d5;
+}
+
+.low-exposure footer {
+    background-color: #201d1d;
+}
+
+.low-exposure button {
+    background-color: #a68a72;
+    color: #201d1d;
+}
+
